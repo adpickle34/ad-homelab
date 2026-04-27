@@ -1,0 +1,23 @@
+# Credentials — never commit these
+*.rdp
+*.pfx
+*.cer
+*.key
+secrets.ps1
+creds.ps1
+passwords.txt
+*.credential
+
+# Windows
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# PowerShell outputs
+*.xml
+gpresult-*.html
+rsop-*.html
+
+# Editor
+.vscode/
+*.suo
